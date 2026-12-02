@@ -81,7 +81,7 @@ O modelo é acessado por meio da API do Groq. O identificador do modelo é confi
 ### 1. Clonar o repositório
 
 ```powershell
-git clone [https://github.com/SEU_USUARIO/accounting-agent.git](https://github.com/SEU_USUARIO/accounting-agent.git)
+git clone [https://github.com/rafaeldjsm/accounting-agent.git](https://github.com/rafaeldjsm/accounting-agent.git)
 cd accounting-agent
 ```
 
