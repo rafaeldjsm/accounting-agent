@@ -4,15 +4,16 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "accounting-agent"
-version = "0.1.0"
+version = "0.3.0"
 description = "AccountingAgent - projeto do curso Engenharia de Agentes de IA em Producao (I2A2)"
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
 
 dependencies = [
-    "langchain",
+    "langchain-core",
     "langchain-groq",
+    "pydantic>=2",
     "python-dotenv",
 ]
 
@@ -25,3 +26,6 @@ dev = [
 
 [tool.setuptools.packages.find]
 where = ["src"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
