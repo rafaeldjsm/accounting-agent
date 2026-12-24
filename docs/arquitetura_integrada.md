@@ -49,6 +49,14 @@ autoriza, executa, registra e decide quando parar**.
 - Débito igual a crédito e valor textual ambíguo são recusados no schema e
   também no domínio.
 
+- Aprovação acima de R$ 10 mil e parada estruturada do loop são bloqueantes
+  por desenho: sequenciais e anteriores à ferramenta, nunca checagens em
+  paralelo. No Agents SDK da OpenAI, o guardrail de entrada em paralelo
+  permitiu que um reembolso fosse enviado antes do bloqueio (teste de
+  23/12/2026, versão 0.29.0); `run_in_parallel=False` evita. Checagem que
+  protege dinheiro precisa rodar antes da ação: aqui, a política de risco
+  decide antes do executor e, sem aprovação, a escrita nem é chamada.
+
 ## Módulos
 
 | Módulo | Responsabilidade |
